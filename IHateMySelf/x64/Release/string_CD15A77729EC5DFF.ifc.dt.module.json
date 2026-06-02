@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\string.obj",
+            "outputs": [
+                "x64\\Release\\string_CD15A77729EC5DFF.ifc.dt.module.json",
+                "x64\\Release\\string_CD15A77729EC5DFF.ifc.dt.d.json",
+                "string.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\string",
+                    "source-path": "d:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.44.35207\\include\\string",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\iostream.obj",
+            "outputs": [
+                "x64\\Release\\iostream_889D4CA2FB05517E.ifc.dt.module.json",
+                "x64\\Release\\iostream_889D4CA2FB05517E.ifc.dt.d.json",
+                "iostream.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\iostream",
+                    "source-path": "d:\\program files\\microsoft visual studio\\2022\\community\\vc\\tools\\msvc\\14.44.35207\\include\\iostream",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

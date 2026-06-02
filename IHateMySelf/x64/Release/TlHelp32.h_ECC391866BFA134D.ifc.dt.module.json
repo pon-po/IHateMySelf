@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Release\\TlHelp32.obj",
+            "outputs": [
+                "x64\\Release\\TlHelp32.h_ECC391866BFA134D.ifc.dt.module.json",
+                "x64\\Release\\TlHelp32.h_ECC391866BFA134D.ifc.dt.d.json",
+                "TlHelp32.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um\\TlHelp32.h",
+                    "source-path": "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\um\\tlhelp32.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
